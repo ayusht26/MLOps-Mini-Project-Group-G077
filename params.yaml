@@ -51,3 +51,11 @@ training:
     - {name: "ridge_a1", model: "ridge", params: {alpha: 1.0}}
     - {name: "rf_100", model: "random_forest", params: {n_estimators: 100, max_depth: 8, random_state: 42}}
     - {name: "gbr_200", model: "gradient_boosting", params: {n_estimators: 200, learning_rate: 0.05, max_depth: 3, random_state: 42}}
+
+monitoring:
+  psi_bins: 10
+  later_train_fraction: 0.7
+  promote_min_improvement: 0.12
+  v1_model_version: 1
+  v2_model_path: "models/model_v2.joblib"
+  holdout_predictions_path: "predictions/holdout_predictions.csv"
